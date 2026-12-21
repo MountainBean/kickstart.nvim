@@ -11,6 +11,13 @@ vim.keymap.set('n', '\\', '<Cmd>Neotree reveal<CR>', { desc = 'NeoTree reveal', 
 
 require('neo-tree').setup {
   filesystem = {
+    filtered_items = {
+      -- when true, they will just be displayed differently than normal items
+      visible = true,
+      -- whether children of filtered parents should inherit their parent's highlight group
+      -- hide_dotfiles = true,
+      -- hide_gitignored = true
+    },
     window = {
       mappings = {
         ['\\'] = 'close_window',
